@@ -1,0 +1,115 @@
+/* ======== ESTILO GERAL ======== */
+body {
+    font-family: Arial, sans-serif;
+    text-align: justify;
+    margin: 0;
+    background-color: #fff9f2;
+    color: #333;
+}
+
+/* ======== CABEÇALHO ======== */
+header {
+    background-color: #d35400;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* ======== MENU ======== */
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: #f39c12;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+}
+nav a:hover {
+    background-color: #e67e22;
+}
+
+/* ======== SEÇÕES ======== */
+section {
+    display: none;
+    padding: 20px;
+}
+.active {
+    display: block;
+}
+
+/* ======== OPÇÕES ======== */
+.opcoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.opcao {
+    border: 1px solid #f39c12;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    width: 120px;
+    background-color: #fff3e0;
+}
+.opcao img {
+    width: 80px;
+    height: 80px;
+    border-radius: 10px;
+}
+
+/* ======== CAMPO DE TEXTO ======== */
+textarea, input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* ======== BOTÕES ======== */
+button {
+    background-color: #e67e22;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 15px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #d35400;
+}
+
+/* ======== ESCONDER ======== */
+.hidden {
+    display: none;
+}
+
+/* ======== CONTADORES ======== */
+.contador {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 5px;
+}
+.contador span {
+    font-weight: bold;
+}
+
+/* ======== RESUMO DO PEDIDO ======== */
+#resumoPedido {
+    background-color: #fff7eb;
+    border: 2px solid #f39c12;
+    border-radius: 12px;
+    padding: 15px;
+    margin-top: 15px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+#resumoPedido pre {
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 8px;
+}

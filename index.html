@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monta Tu! Pizzaria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ======== CABEÇALHO ======== -->
+    <header>
+        <h1>🍕 Monta Tú! Pizzaria</h1>
+        <p>Onde o chef é você!</p>
+    </header>
+
+    <!-- ======== MENU DE NAVEGAÇÃO ======== -->
+    <nav>
+        <a href="#" onclick="mostrarAba('inicio')">Início</a>
+        <a href="#" onclick="mostrarAba('pedido')">Fazer Pedido</a>
+        <a href="#" onclick="mostrarAba('empresa')">Conheça Nossa Empresa</a>
+        <a href="https://wa.me/5591988120381" target="_blank">WhatsApp</a>
+    </nav>
+
+    <!-- ======== ABA INICIAL ======== -->
+    <section id="inicio" class="active">
+        <h2 style="text-align: center;">Bem-vindo à Monta Tú!</h2>
+        <p style="text-align: center;">Monte sua pizza escolhendo cada detalhe, da massa até a bebida. 🍕</p>
+
+        <div style="text-align: center;">
+      <img src="imagens/logotipo.jpg" width="400" height="400;" alt="Logotipo Monta Tú" >
+    </div>
+    
+    </section>
+
+    <!-- ======== ABA SOBRE A EMPRESA ======== -->
+    <section id="empresa">
+        <h2>Sobre nós</h2>
+        <p>A Monta Tú! Pizzaria chegou para transformar a maneira como você saboreia uma boa pizza! <br>
+             Aqui, o chef é você — o cliente tem a liberdade de criar sua própria combinação de sabores,
+              escolhendo entre diversos ingredientes frescos e de qualidade. Nossa missão é proporcionar uma experiência única e
+               personalizada, em que cada pizza reflita o gosto e a criatividade de quem a monta.
+Com o propósito de inovar no mercado e oferecer um atendimento transparente, respeitoso e sustentável, buscamos conquistar um 
+público fiel que valoriza o controle sobre o que consome.
+ Nosso diferencial está na liberdade de personalização: o cliente monta
+ sua “pizza perfeita” e paga de forma justa, com o preço final definido por peso. <br>
+Atendemos pelo delivery, oferecendo praticidade e conforto para que você receba sua pizza personalizada em casa. Estamos presentes
+ nas redes sociais — Instagram, WhatsApp, Facebook — e em plataformas como o Anota Aí, onde você pode fazer seus pedidos de
+  maneira rápida e simples. <br>
+Funcionamos de quarta a domingo, das 17h20 às 23h00, sempre prontos para levar até você uma experiência gastronômica criativa e
+ saborosa. Para fortalecer nosso relacionamento com os clientes, criamos ações de fidelização, como o programa “Indique um amigo e
+ ganhe desconto” e o Cartão Fidelidade, que oferece 10% de desconto na próxima compra a cada pizza adquirida.
+A Monta Tu! Pizzaria acredita que comer bem é também se divertir e criar, e por isso convidamos você a soltar a imaginação e 
+descobrir novos sabores. <br>
+👉 Monta Tu! Pizzaria – onde o chef é você!</p>
+
+<div style="text-align: center;">
+      <img src="imagens/logotipo.jpg" width="400" height="400;" alt="Logotipo Monta Tú">
+    </div>
+
+    </section>
+
+    <!-- ======== ABA DE PEDIDO ======== -->
+    <section id="pedido">
+        <h2>Monte sua pizza</h2>
+
+        <!-- ETAPA 1: ESCOLHA DA MASSA -->
+        <div id="massa">
+            <h3>Escolha sua Massa</h3>
+            <div id="opcoes-massa" class="opcoes"></div>
+        </div>
+
+        <!-- ETAPA 2: ESCOLHA DOS INGREDIENTES -->
+        <div id="ingredientes" class="hidden">
+            <h3>Escolha seus Ingredientes</h3>
+            <div id="opcoes"></div>
+
+            <!-- CAMPO DE OBSERVAÇÕES -->
+            <h4>Observações:</h4>
+            <textarea id="obs" placeholder="Ex: sem cebola, borda recheada..."></textarea>
+
+            <!-- DADOS DO CLIENTE -->
+            <h4>Seus dados:</h4>
+            <input type="text" id="nome" placeholder="Seu nome completo">
+            <input type="text" id="endereco" placeholder="Endereço para entrega">
+
+            <!-- MOSTRA TOTAL -->
+            <h4>Total: R$ <span id="total">0.00</span></h4>
+
+            <!-- BOTÃO MOSTRAR RESUMO -->
+            <button onclick="finalizarPedido()">Ver resumo do pedido</button>
+
+            <!-- RESUMO DO PEDIDO -->
+            <div id="resumoPedido" class="hidden">
+                <h4>🧾 Seu pedido:</h4>
+                <pre id="resumoTexto"></pre>
+                <button onclick="enviarWhatsApp()">Enviar pelo WhatsApp</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conecta com o arquivo JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+
